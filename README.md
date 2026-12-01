@@ -1,10 +1,10 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Software+Engineering+Student;Future+Full+Stack+Developer;Addicted+to+Coding!&font=Fira%20Code&color=00BFFF&center=true&width=420&height=60" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Software+Engineering+Student;Junior+Full+Stack+Developer;Addicted+to+Coding!&font=Fira%20Code&color=00BFFF&center=true&width=420&height=60" alt="Typing SVG" />
 </h1>
 
 <img src="https://readme-typing-svg.demolab.com/?lines=Hi+%F0%9F%91%8B,+I%27m+wirobi!;Nice+to+meet+you!&font=Fira%20Code&weight=600&size=22&color=58A6FF&width=600&height=45&pause=1500" alt="Hi, I'm wirobi!" />
 
-**Software Engineering Student | Junior Developer** 🇨🇷
+**Software Engineering Student | Junior Full Stack Developer** 🇨🇷
 
 ## 🧑‍💻 About Me
 
