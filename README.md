@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.demolab.com/?lines=Software+Engineering+Student;Future+Full+Stack+Developer;Addicted+to+Coding!&font=Fira%20Code&color=00BFFF&center=true&width=420&height=60" alt="Typing SVG" />
 </h1>
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Hi+%F0%9F%91%8B,+I%27m+Wilberth+Guill%C3%A9n+Aguilar!;Nice+to+meet+you!&font=Fira%20Code&weight=600&size=22&color=58A6FF&width=600&height=45&pause=1500" alt="Hi, I'm Wilberth Guillén Aguilar!" />
+<img src="https://readme-typing-svg.demolab.com/?lines=Hi+%F0%9F%91%8B,+I%27m+wirobi!;Nice+to+meet+you!&font=Fira%20Code&weight=600&size=22&color=58A6FF&width=600&height=45&pause=1500" alt="Hi, I'm wirobi!" />
 
 **Software Engineering Student | Junior Developer** 🇨🇷
 
@@ -35,18 +35,18 @@
 
 ## 📊 GitHub Stats
 
-<a href="https://github.com/WGuillenDev">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=WGuillenDev&show_icons=true&theme=radical" alt="WGuillenDev's GitHub stats" />
+<a href="https://github.com/wirobi">
+  <img align="center" src="https://github-readme-stats.vercel.app/api?username=wirobi&show_icons=true&theme=radical" alt="wirobi's GitHub stats" />
 </a>
 
 <br/><br/>
-<a href="https://github.com/WGuillenDev">
-  <img align="center" src="https://streak-stats.demolab.com/?user=WGuillenDev&theme=radical" alt="WGuillenDev's streak" />
+<a href="https://github.com/wirobi">
+  <img align="center" src="https://streak-stats.demolab.com/?user=wirobi&theme=radical" alt="wirobi's streak" />
 </a>
 
 <br/><br/>
-<a href="https://github.com/WGuillenDev">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WGuillenDev&langs_count=6&layout=compact&theme=radical" alt="Most Used Languages" />
+<a href="https://github.com/wirobi">
+  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wirobi&langs_count=6&layout=compact&theme=radical" alt="Most Used Languages" />
 </a>
 
 ---
