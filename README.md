@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Software+Engineering+Student;Future+Full+Stack+Developer;Addicted+to+Coding!&font=Fira%20Code&color=00BFFF&center=true&width=420&height=60" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=wirobi;Software+Engineering+Student;Future+Full+Stack+Developer;Addicted+to+Coding!&font=Fira%20Code&color=00BFFF&center=true&width=420&height=60" alt="Typing SVG" />
 </h1>
 
 <img src="https://readme-typing-svg.demolab.com/?lines=Hi+%F0%9F%91%8B,+I%27m+wirobi!;Nice+to+meet+you!&font=Fira%20Code&weight=600&size=22&color=58A6FF&width=600&height=45&pause=1500" alt="Hi, I'm wirobi!" />
@@ -36,7 +36,7 @@
 ## 📊 GitHub Stats
 
 <a href="https://github.com/wirobi">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=wirobi&show_icons=true&theme=radical" alt="wirobi's GitHub stats" />
+  <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wirobi&theme=radical" alt="wirobi's GitHub stats" />
 </a>
 
 <br/><br/>
@@ -46,7 +46,7 @@
 
 <br/><br/>
 <a href="https://github.com/wirobi">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wirobi&langs_count=6&layout=compact&theme=radical" alt="Most Used Languages" />
+  <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=wirobi&theme=radical" alt="Most Used Languages" />
 </a>
 
 ---
